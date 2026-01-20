@@ -1,0 +1,20 @@
+// main.scss Archivo manifiesto
+
+// abstracts
+@use './abstracts/mixins';
+@use './abstracts/variables';
+
+// vendors
+
+// base
+@use './base/reset';
+
+// layout
+@use './layout/main-section.scss';
+
+// components
+@use './components/card';
+
+// pages
+
+// themes

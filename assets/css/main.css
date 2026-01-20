@@ -1,0 +1,57 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  font-family: "Helvetica Neue", sans-serif;
+  width: 100%;
+  border: 1px solid #ddd;
+  border-radius: 0.25rem;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+@media (min-width: 768px) {
+  .card {
+    width: 650px;
+  }
+}
+@media (min-width: 992px) {
+  .card {
+    width: 30%;
+  }
+}
+.card__image {
+  max-width: 100%;
+  border-bottom: 1px solid #ddd;
+  margin-bottom: 1rem;
+}
+.card__title {
+  margin-bottom: 0.5rem;
+  font-size: 20px;
+}
+.card__footer {
+  margin-top: 2rem;
+  border-top: 1px solid #ddd;
+  padding: 0.5rem 0;
+}
+.card__link {
+  text-decoration: none;
+  color: #3498db;
+  transition: all 0.3s ease;
+}
+.card__link:hover {
+  border-bottom: 2px solid #2ecc71;
+  color: #2ecc71;
+}
+
+/*# sourceMappingURL=main.css.map */

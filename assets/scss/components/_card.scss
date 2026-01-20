@@ -1,0 +1,50 @@
+@use '../abstracts/variables'; // namespace -> variables.$alguna-variable
+@use '../abstracts/mixins'; // namespace -> mixins.nombre-mixin
+
+// Components
+// 1. Card
+.card {
+  font-family: variables.$font-stack;
+  width: 100%;
+  border: 1px solid variables.$light-color;
+  border-radius: variables.$spacer-xs;
+  padding: variables.$spacer;
+  margin-bottom: variables.$spacer;
+  color: variables.$dark-color;
+
+  // Mixins responsivos
+  @include mixins.respond-to(tablet) {
+    width: 650px;
+  }
+
+  @include mixins.respond-to(desktop) {
+    width: 30%;
+  }
+
+  &__image {
+    max-width: 100%;
+    border-bottom: 1px solid variables.$light-color;
+    margin-bottom: variables.$spacer;
+  }
+
+  &__title {
+    margin-bottom: variables.$spacer-sm;
+    font-size: variables.$font-size-base * 1.25;
+  }
+
+  &__footer {
+    margin-top: variables.$spacer-lg;
+    border-top: 1px solid variables.$light-color;
+    padding: variables.$spacer-sm 0;
+  }
+
+  &__link {
+    text-decoration: none;
+    color: variables.$primary-color;
+    transition: all 0.3s ease;
+    &:hover {
+      border-bottom: 2px solid variables.$secodary-color;
+      color: variables.$secodary-color;
+    }
+  }
+}

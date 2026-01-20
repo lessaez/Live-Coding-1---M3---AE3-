@@ -1,0 +1,6 @@
+@use '../abstracts/mixins';
+
+.main {
+  @include mixins.flex-layout(center, center);
+  height: 100vh;
+}

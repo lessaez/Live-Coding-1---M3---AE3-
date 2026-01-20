@@ -1,0 +1,24 @@
+// Mixins
+// 1. Responsive - media queries
+@mixin respond-to($tamanio) {
+  @if $tamanio == mobile {
+    @media (min-width: 576px) {
+      @content;
+    }
+  } @else if $tamanio == tablet {
+    @media (min-width: 768px) {
+      @content;
+    }
+  } @else if $tamanio == desktop {
+    @media (min-width: 992px) {
+      @content;
+    }
+  }
+}
+
+// 2. Flexbox layout
+@mixin flex-layout($justif, $align) {
+  display: flex;
+  justify-content: $justif;
+  align-items: $align;
+}
